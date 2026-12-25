@@ -1,7 +1,6 @@
 # Hey, I'm Artur 👋
 
-I build fullstack systems and automation that turns repetitive work into reliable code.
-Right now I'm looking for an internship in backend / software development.
+I build backend systems and automation that turns repetitive work into reliable code.
 
 ---
 
@@ -49,4 +48,4 @@ Right now I'm looking for an internship in backend / software development.
 
 ---
 
-📫 Open to internships and automation projects — reach me at arturram2004@gmail.com
+📫 Reach me at arturram2004@gmail.com
