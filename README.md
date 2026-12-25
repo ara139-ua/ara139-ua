@@ -1,7 +1,5 @@
 # Hey, I'm Artur 👋
 
-> 4th-year Computer Engineering student · Backend & automation developer · Alicante, Spain 🇪🇸
-
 I build backend systems and automation that turns repetitive work into reliable code.
 Right now I'm looking for an internship in backend / software development.
 
